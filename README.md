@@ -1,4 +1,6 @@
 
+
+
 # 🔬 ResearchMind — Multi-Agent AI Research Assistant
 
 ResearchMind is a multi-agent AI application built with **LangChain**, **Google Gemini**, **Tavily**, and **Streamlit**. Four specialized agents collaborate sequentially to search the web, scrape deep content from top sources, draft a structured research report, and critically evaluate the final output.
@@ -29,7 +31,7 @@ multi-Agent/
 ├── .gitignore          # Excludes .env, .venv/, and cache files
 └── .env                # API keys (not committed to GitHub)
 
----
+```
 
 ---
 
